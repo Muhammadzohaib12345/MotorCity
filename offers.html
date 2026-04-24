@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Special Offers — MotorsCity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-slot">motors<span class="dot">city</span></a>
+    <button class="menu-toggle icon-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <ul class="nav-links">
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.direct">Direct Purchase</a></li>
+      <li><a class="nav-link" href="auction.html" data-i18n="nav.auction">Auction</a></li>
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.research">Research Car</a></li>
+      <li><a class="nav-link" href="direct-purchase.html?cat=outlet" data-i18n="nav.outlet">Outlet</a></li>
+      <li><a class="nav-link active" href="offers.html" data-i18n="nav.offers">Offers</a></li>
+      <li><a class="nav-link" href="financing.html" data-i18n="nav.financing">Financing <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="financing.html" data-i18n="nav.financing">Financing</a>
+          <a href="finance-application.html" data-i18n="nav.apply_finance">Apply for Finance</a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="#" data-i18n="nav.more">More <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-icons">
+      <button class="lang-toggle"><span class="active-lang">EN</span><span style="color:var(--muted-2)">/</span><span class="inactive-lang">AR</span></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 100 4h4v-4z"/></svg></button>
+      <div style="position:relative">
+        <button id="profileBtn" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <div id="profileMenu" class="profile-menu">
+          <a href="login.html" data-i18n="auth.login">Login</a>
+          <a href="signup.html" data-i18n="auth.signup">Sign Up</a>
+        </div>
+      </div>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg><span class="dot-badge"></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1 data-i18n="offers.title">Special Offers</h1>
+    <p data-i18n="offers.subtitle">Limited-time deals on premium vehicles. Save up to SAR 50,000 on select models this month.</p>
+  </div>
+</section>
+
+<main class="container" style="padding:40px 0;">
+  <div class="card-grid">
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">–18% OFF</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>Mercedes-Benz GLE 450</h4>
+        <div class="card-sub">2024 · AMG Line · Zero km</div>
+        <div style="margin-top:10px;">
+          <span style="text-decoration:line-through;color:var(--muted);font-size:14px;">SAR 465,000</span>
+          <div class="card-price">SAR 385,000</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">–12% OFF</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>BMW 740Li xDrive</h4>
+        <div class="card-sub">2024 · M Sport · Zero km</div>
+        <div style="margin-top:10px;">
+          <span style="text-decoration:line-through;color:var(--muted);font-size:14px;">SAR 595,000</span>
+          <div class="card-price">SAR 524,000</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">SAR 30K OFF</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>Lexus LS 500</h4>
+        <div class="card-sub">2023 · F Sport · Zero km</div>
+        <div style="margin-top:10px;">
+          <span style="text-decoration:line-through;color:var(--muted);font-size:14px;">SAR 425,000</span>
+          <div class="card-price">SAR 395,000</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">0% FINANCE</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>Toyota Land Cruiser GXR</h4>
+        <div class="card-sub">2024 · V6 · Zero km</div>
+        <div style="margin-top:10px;">
+          <div class="card-price">SAR 285,000</div>
+          <div style="color:var(--green);font-size:12px;font-weight:600;" data-i18n="offers.zero_interest">0% interest for 36 months</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">–20% OFF</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1606611013016-969c19ba27bb?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>BMW X7 xDrive40i</h4>
+        <div class="card-sub">2023 · M Sport · Zero km</div>
+        <div style="margin-top:10px;">
+          <span style="text-decoration:line-through;color:var(--muted);font-size:14px;">SAR 548,000</span>
+          <div class="card-price">SAR 438,000</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">FREE SERVICE</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>Lexus LX 600</h4>
+        <div class="card-sub">2024 · F Sport · Zero km</div>
+        <div style="margin-top:10px;">
+          <div class="card-price">SAR 555,000</div>
+          <div style="color:var(--green);font-size:12px;font-weight:600;" data-i18n="offers.free_service">+ 5 years free service</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">–15% OFF</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>Porsche Cayenne</h4>
+        <div class="card-sub">2023 · Coupé · Zero km</div>
+        <div style="margin-top:10px;">
+          <span style="text-decoration:line-through;color:var(--muted);font-size:14px;">SAR 485,000</span>
+          <div class="card-price">SAR 412,000</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">–10% OFF</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>Porsche 911 Carrera</h4>
+        <div class="card-sub">2023 · 992 · Zero km</div>
+        <div style="margin-top:10px;">
+          <span style="text-decoration:line-through;color:var(--muted);font-size:14px;">SAR 625,000</span>
+          <div class="card-price">SAR 562,500</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+
+    <article class="card" style="position:relative;">
+      <span class="offer-badge">TRADE-IN +10%</span>
+      <div class="card-media"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80" alt="" /></div>
+      <div class="card-body">
+        <h4>BMW M4 Competition</h4>
+        <div class="card-sub">2024 · Coupé · Zero km</div>
+        <div style="margin-top:10px;">
+          <div class="card-price">SAR 475,000</div>
+          <div style="color:var(--green);font-size:12px;font-weight:600;" data-i18n="offers.trade_bonus">+10% trade-in bonus</div>
+        </div>
+        <a href="offer-detail.html" class="btn btn-primary" style="width:100%;margin-top:12px;" data-i18n="offers.claim">Claim This Offer</a>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-slot" style="color:#fff">motors<span class="dot">city</span></div>
+        <p class="tagline" data-i18n="footer.tagline">MotorsCity is Saudi Arabia's premium automotive marketplace.</p>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)"><span data-i18n="footer.cr">Commercial Registration</span>: 1010-485-229</div>
+        <div class="footer-social">
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        <a href="offers.html" data-i18n="nav.offers">Offers</a>
+        <a href="auction.html" data-i18n="nav.auction">Auction</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.support">Support</h5>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        <a href="financing.html" data-i18n="nav.financing">Financing</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <div class="contact-mini">
+          <strong>WhatsApp</strong>+966 50 123 4567<br/><br/>
+          <strong>Email</strong>hello@motorscity.com
+        </div>
+        <div class="payment-cards">
+          <span class="pay-card">VISA</span>
+          <span class="pay-card">MASTERCARD</span>
+          <span class="pay-card">MADA</span>
+          <span class="pay-card">AMEX</span>
+          <span class="pay-card">STC PAY</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 MotorsCity. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>Made with 🚗 in Riyadh</div>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

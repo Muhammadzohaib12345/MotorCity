@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — MotorsCity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-slot">motors<span class="dot">city</span></a>
+    <button class="menu-toggle icon-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <ul class="nav-links">
+      <li><a class="nav-link " href="direct-purchase.html" data-i18n="nav.direct">Direct Purchase</a></li>
+      <li><a class="nav-link " href="auction.html" data-i18n="nav.auction">Auction</a></li>
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.research">Research Car</a></li>
+      <li><a class="nav-link" href="direct-purchase.html?cat=outlet" data-i18n="nav.outlet">Outlet</a></li>
+      <li><a class="nav-link " href="offers.html" data-i18n="nav.offers">Offers</a></li>
+      <li><a class="nav-link " href="financing.html" data-i18n="nav.financing">Financing <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="financing.html" data-i18n="nav.financing">Financing</a>
+          <a href="finance-application.html" data-i18n="nav.apply_finance">Apply for Finance</a>
+        </div>
+      </li>
+      <li><a class="nav-link active" href="#" data-i18n="nav.more">More <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-icons">
+      <button class="lang-toggle"><span class="active-lang">EN</span><span style="color:var(--muted-2)">/</span><span class="inactive-lang">AR</span></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 100 4h4v-4z"/></svg></button>
+      <div style="position:relative">
+        <button id="profileBtn" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <div id="profileMenu" class="profile-menu">
+          <a href="login.html" data-i18n="auth.login">Login</a>
+          <a href="signup.html" data-i18n="auth.signup">Sign Up</a>
+        </div>
+      </div>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg><span class="dot-badge"></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1 data-i18n="faq.title">Frequently Asked Questions</h1>
+    <p data-i18n="faq.subtitle">Quick answers to what our customers ask most. Can't find what you need? Contact us any time.</p>
+  </div>
+</section>
+
+<main class="container" style="padding:40px 0 80px;max-width:860px;">
+
+  <!-- Category tabs -->
+  <div class="auction-filters" style="border-bottom:1px solid var(--border);margin-bottom:32px;padding:18px 0;">
+    <button class="pill active">All</button>
+    <button class="pill" data-i18n="faq.cat_buying">Buying</button>
+    <button class="pill" data-i18n="faq.cat_selling">Selling</button>
+    <button class="pill" data-i18n="faq.cat_finance">Financing</button>
+    <button class="pill" data-i18n="faq.cat_auction">Auctions</button>
+    <button class="pill" data-i18n="faq.cat_warranty">Warranty</button>
+    <button class="pill" data-i18n="faq.cat_delivery">Delivery</button>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q1">How do I buy a car on MotorsCity?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a1">Browse our listings, tap "Buy Now" on any car, fill in your contact details, and our advisor will reach out within 24 hours to arrange inspection, test drive, and paperwork. You can also visit any of our partner showrooms in person.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q2">Are all vehicles inspected before listing?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a2">Yes. Every used vehicle undergoes a 200-point inspection covering engine, transmission, brakes, suspension, electronics, interior, and exterior. The full report is shared with you before purchase.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q3">What warranty comes with my purchase?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a3">New vehicles carry the full manufacturer warranty. Used vehicles come with a 6-month / 10,000 km MotorsCity warranty covering engine and transmission. Extended warranty packages are available.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q4">How does auction bidding work?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a4">Register for a free account, verify your ID, and place a refundable SAR 5,000 deposit. You can then bid on any live auction. If you win, your deposit applies to the purchase and you have 72 hours to complete payment.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q5">Can I finance any car on the platform?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a5">Most listings qualify for finance. Our partner banks (Al Rajhi, SNB, Riyad Bank) offer Sharia-compliant plans with profit rates from 2.5%, tenures up to 60 months, and financing up to 80% of vehicle value.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q6">Do you deliver nationwide?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a6">Yes. We deliver to all major cities across Saudi Arabia — Riyadh, Jeddah, Mecca, Medina, Dammam, Khobar, Tabuk, Abha, and Taif. Delivery is free within the same city and discounted intercity.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q7">How do I sell my car through MotorsCity?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a7">Submit your vehicle details through our "Sell Your Car" flow. We'll schedule a free inspection at any partner center, present you with a guaranteed purchase offer within 24 hours, and pay you immediately upon acceptance.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q8">Can I return a car after purchase?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a8">We offer a 7-day / 300 km peace-of-mind return policy on all certified used vehicles. If you're not satisfied, return the car in its original condition for a full refund less a small processing fee.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q9">What documents do I need to buy?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a9">For cash: National ID/Iqama and valid driver's license. For finance: add 3 months bank statements, salary certificate, and employment letter. Our team handles all registration and transfer paperwork.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q"><span data-i18n="faq.q10">Are there any hidden fees?</span></button>
+    <div class="faq-a"><p data-i18n="faq.a10">No. The listed price includes VAT, vehicle transfer, and first-year registration. Financing has zero application fees. The only extras are optional: window tinting, extended warranty, and delivery outside your city.</p></div>
+  </div>
+
+  <!-- still need help -->
+  <div class="card-panel text-center" style="margin-top:40px;">
+    <h3 style="font-family:var(--font-display);font-size:26px;margin:0 0 8px;text-transform:uppercase;" data-i18n="faq.still_need">Still have questions?</h3>
+    <p style="color:var(--muted);margin:0 0 18px;" data-i18n="faq.still_sub">Our team is ready to help 7 days a week.</p>
+    <a href="contact.html" class="btn btn-primary" data-i18n="faq.contact_btn">Contact Support</a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-slot" style="color:#fff">motors<span class="dot">city</span></div>
+        <p class="tagline" data-i18n="footer.tagline">MotorsCity is Saudi Arabia's premium automotive marketplace.</p>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)"><span data-i18n="footer.cr">Commercial Registration</span>: 1010-485-229</div>
+        <div class="footer-social">
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        <a href="offers.html" data-i18n="nav.offers">Offers</a>
+        <a href="auction.html" data-i18n="nav.auction">Auction</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.support">Support</h5>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        <a href="financing.html" data-i18n="nav.financing">Financing</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <div class="contact-mini">
+          <strong>WhatsApp</strong>+966 50 123 4567<br/><br/>
+          <strong>Email</strong>hello@motorscity.com
+        </div>
+        <div class="payment-cards">
+          <span class="pay-card">VISA</span>
+          <span class="pay-card">MASTERCARD</span>
+          <span class="pay-card">MADA</span>
+          <span class="pay-card">AMEX</span>
+          <span class="pay-card">STC PAY</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 MotorsCity. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>Made with 🚗 in Riyadh</div>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

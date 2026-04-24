@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply for Finance — MotorsCity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-slot">motors<span class="dot">city</span></a>
+    <button class="menu-toggle icon-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <ul class="nav-links">
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.direct">Direct Purchase</a></li>
+      <li><a class="nav-link" href="auction.html" data-i18n="nav.auction">Auction</a></li>
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.research">Research Car</a></li>
+      <li><a class="nav-link" href="direct-purchase.html?cat=outlet" data-i18n="nav.outlet">Outlet</a></li>
+      <li><a class="nav-link" href="offers.html" data-i18n="nav.offers">Offers</a></li>
+      <li><a class="nav-link active" href="financing.html" data-i18n="nav.financing">Financing <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="financing.html" data-i18n="nav.financing">Financing</a>
+          <a href="finance-application.html" data-i18n="nav.apply_finance">Apply for Finance</a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="#" data-i18n="nav.more">More <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-icons">
+      <button class="lang-toggle"><span class="active-lang">EN</span><span style="color:var(--muted-2)">/</span><span class="inactive-lang">AR</span></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 100 4h4v-4z"/></svg></button>
+      <div style="position:relative">
+        <button id="profileBtn" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <div id="profileMenu" class="profile-menu">
+          <a href="login.html" data-i18n="auth.login">Login</a>
+          <a href="signup.html" data-i18n="auth.signup">Sign Up</a>
+        </div>
+      </div>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg><span class="dot-badge"></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1 data-i18n="finance_app.title">Apply for Finance</h1>
+    <p data-i18n="finance_app.subtitle">Complete the application below. Our finance team will contact you with a tailored offer within 24 hours.</p>
+  </div>
+</section>
+
+<main class="container" style="padding:40px 0 80px;">
+  <div class="card-panel" style="max-width:900px;margin:0 auto;">
+
+    <!-- Steps indicator -->
+    <div style="display:flex;gap:8px;margin-bottom:32px;">
+      <div style="flex:1;padding:10px;background:var(--accent);color:#fff;border-radius:8px;text-align:center;font-size:13px;font-weight:600;">1. <span data-i18n="finance_app.s1">Personal</span></div>
+      <div style="flex:1;padding:10px;background:var(--surface-2);border-radius:8px;text-align:center;font-size:13px;color:var(--muted);">2. <span data-i18n="finance_app.s2">Employment</span></div>
+      <div style="flex:1;padding:10px;background:var(--surface-2);border-radius:8px;text-align:center;font-size:13px;color:var(--muted);">3. <span data-i18n="finance_app.s3">Vehicle & Finance</span></div>
+    </div>
+
+    <!-- Personal section -->
+    <h3 style="font-family:var(--font-display);font-size:22px;margin:0 0 18px;text-transform:uppercase;" data-i18n="finance_app.personal">Personal Information</h3>
+    <div class="form-grid">
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.first_name">First Name</label>
+          <input type="text" required />
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.middle_name">Middle Name</label>
+          <input type="text" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.last_name">Last Name</label>
+          <input type="text" required />
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.dob">Date of Birth</label>
+          <input type="date" required />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.contact">Contact No.</label>
+          <input type="tel" placeholder="+966 ..." required />
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.email">Email</label>
+          <input type="email" required />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.national_id">National ID / Iqama</label>
+          <input type="text" required />
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.nationality">Nationality</label>
+          <select>
+            <option>Saudi</option><option>Egyptian</option><option>Indian</option>
+            <option>Pakistani</option><option>Filipino</option><option>Jordanian</option><option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.marital">Marital Status</label>
+          <select>
+            <option>Single</option><option>Married</option><option>Divorced</option><option>Widowed</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.dependents">Number of Dependents</label>
+          <input type="number" min="0" value="0" />
+        </div>
+      </div>
+      <div class="form-field">
+        <label data-i18n="form.city">City of Residence</label>
+        <select>
+          <option>Riyadh</option><option>Jeddah</option><option>Mecca</option><option>Medina</option>
+          <option>Dammam</option><option>Khobar</option><option>Tabuk</option><option>Abha</option><option>Taif</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label data-i18n="form.address">Residential Address</label>
+        <textarea placeholder="Street, district, building, postal code..."></textarea>
+      </div>
+    </div>
+
+    <!-- Employment section -->
+    <h3 style="font-family:var(--font-display);font-size:22px;margin:36px 0 18px;text-transform:uppercase;" data-i18n="finance_app.employment">Employment & Income</h3>
+    <div class="form-grid">
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.employment_status">Employment Status</label>
+          <select>
+            <option>Employed — Private Sector</option>
+            <option>Employed — Government</option>
+            <option>Self-Employed / Business Owner</option>
+            <option>Retired</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.employer">Employer / Company Name</label>
+          <input type="text" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.job_title">Job Title</label>
+          <input type="text" />
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.years_employed">Years with Employer</label>
+          <input type="number" min="0" value="2" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.monthly_income">Monthly Income (SAR)</label>
+          <input type="number" min="0" required />
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.other_income">Other Monthly Income (SAR)</label>
+          <input type="number" min="0" value="0" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.monthly_obligations">Monthly Obligations (SAR)</label>
+          <input type="number" min="0" value="0" />
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.bank">Salary Bank</label>
+          <select>
+            <option>Al Rajhi Bank</option><option>Saudi National Bank (SNB)</option>
+            <option>Riyad Bank</option><option>Banque Saudi Fransi</option>
+            <option>Alinma Bank</option><option>Arab National Bank</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vehicle section -->
+    <h3 style="font-family:var(--font-display);font-size:22px;margin:36px 0 18px;text-transform:uppercase;" data-i18n="finance_app.vehicle">Vehicle & Finance Details</h3>
+    <div class="form-grid">
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.select_vehicle">Preferred Vehicle</label>
+          <select>
+            <option>I haven't chosen yet</option>
+            <option>Mercedes-Benz GLE 450</option>
+            <option>BMW 740Li xDrive</option>
+            <option>Lexus LS 500</option>
+            <option>Toyota Land Cruiser GXR</option>
+            <option>Porsche Cayenne</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.category">Category</label>
+          <select>
+            <option>New</option><option>Used</option><option>Outlet</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label data-i18n="form.vehicle_price">Vehicle Price (SAR)</label>
+          <input type="number" min="10000" placeholder="e.g. 250000" />
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.down_payment">Down Payment (SAR)</label>
+          <input type="number" min="0" placeholder="e.g. 50000" />
+        </div>
+      </div>
+      <div class="form-field">
+        <label data-i18n="form.tenure">Preferred Tenure</label>
+        <select>
+          <option>12 months</option><option>24 months</option><option>36 months</option>
+          <option selected>48 months</option><option>60 months</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label data-i18n="form.notes">Additional Notes</label>
+        <textarea placeholder="Anything else we should know..."></textarea>
+      </div>
+      <label style="display:flex;gap:10px;font-size:13px;color:var(--muted);align-items:flex-start;">
+        <input type="checkbox" checked style="margin-top:3px;"/>
+        <span data-i18n="form.terms_consent">I agree to the Terms & Conditions and authorize MotorsCity to process my application and perform a soft credit check.</span>
+      </label>
+      <button class="btn btn-primary" style="margin-top:10px;padding:16px;font-size:15px;" data-i18n="btn.submit_application">Submit Application</button>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-slot" style="color:#fff">motors<span class="dot">city</span></div>
+        <p class="tagline" data-i18n="footer.tagline">MotorsCity is Saudi Arabia's premium automotive marketplace.</p>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)"><span data-i18n="footer.cr">Commercial Registration</span>: 1010-485-229</div>
+        <div class="footer-social">
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        <a href="offers.html" data-i18n="nav.offers">Offers</a>
+        <a href="auction.html" data-i18n="nav.auction">Auction</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.support">Support</h5>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        <a href="financing.html" data-i18n="nav.financing">Financing</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <div class="contact-mini">
+          <strong>WhatsApp</strong>+966 50 123 4567<br/><br/>
+          <strong>Email</strong>hello@motorscity.com
+        </div>
+        <div class="payment-cards">
+          <span class="pay-card">VISA</span>
+          <span class="pay-card">MASTERCARD</span>
+          <span class="pay-card">MADA</span>
+          <span class="pay-card">AMEX</span>
+          <span class="pay-card">STC PAY</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 MotorsCity. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>Made with 🚗 in Riyadh</div>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — MotorsCity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-slot">motors<span class="dot">city</span></a>
+    <button class="menu-toggle icon-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <ul class="nav-links">
+      <li><a class="nav-link " href="direct-purchase.html" data-i18n="nav.direct">Direct Purchase</a></li>
+      <li><a class="nav-link " href="auction.html" data-i18n="nav.auction">Auction</a></li>
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.research">Research Car</a></li>
+      <li><a class="nav-link" href="direct-purchase.html?cat=outlet" data-i18n="nav.outlet">Outlet</a></li>
+      <li><a class="nav-link " href="offers.html" data-i18n="nav.offers">Offers</a></li>
+      <li><a class="nav-link " href="financing.html" data-i18n="nav.financing">Financing <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="financing.html" data-i18n="nav.financing">Financing</a>
+          <a href="finance-application.html" data-i18n="nav.apply_finance">Apply for Finance</a>
+        </div>
+      </li>
+      <li><a class="nav-link active" href="#" data-i18n="nav.more">More <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-icons">
+      <button class="lang-toggle"><span class="active-lang">EN</span><span style="color:var(--muted-2)">/</span><span class="inactive-lang">AR</span></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 100 4h4v-4z"/></svg></button>
+      <div style="position:relative">
+        <button id="profileBtn" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <div id="profileMenu" class="profile-menu">
+          <a href="login.html" data-i18n="auth.login">Login</a>
+          <a href="signup.html" data-i18n="auth.signup">Sign Up</a>
+        </div>
+      </div>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg><span class="dot-badge"></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1 data-i18n="about.title">About MotorsCity</h1>
+    <p data-i18n="about.subtitle">Saudi Arabia's most trusted automotive marketplace, built for buyers who refuse to compromise.</p>
+  </div>
+</section>
+
+<main class="container" style="padding:40px 0 80px;">
+  <img class="about-hero-img" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600&q=80" alt="" />
+
+  <div class="two-col">
+    <div>
+      <h2 style="font-family:var(--font-display);font-size:40px;text-transform:uppercase;margin:0 0 16px;" data-i18n="about.story_title">Our Story</h2>
+      <p style="color:var(--muted);line-height:1.8;" data-i18n="about.story_p1">Founded in Riyadh in 2019, MotorsCity began with a simple promise: make buying a car in Saudi Arabia faster, more transparent, and genuinely enjoyable. We combined certified physical showrooms with a modern digital platform so every vehicle you see online is one you can inspect, test-drive, and drive home the same week.</p>
+      <p style="color:var(--muted);line-height:1.8;margin-top:14px;" data-i18n="about.story_p2">Today we list thousands of new, used, and outlet vehicles from over 40 trusted dealerships across the Kingdom. Every car goes through a 200-point inspection, every price is negotiated for you, and every purchase is backed by our MotorsCity warranty.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=900&q=80" style="width:100%;border-radius:var(--radius-lg);aspect-ratio:4/3;object-fit:cover;" />
+  </div>
+
+  <!-- Stats -->
+  <section style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;">
+    <div class="feature-card text-center">
+      <div class="fc-num">12,500+</div>
+      <h4 data-i18n="about.stat1">Vehicles Sold</h4>
+      <p data-i18n="about.stat1_d">Across the Kingdom since 2019.</p>
+    </div>
+    <div class="feature-card text-center">
+      <div class="fc-num">40+</div>
+      <h4 data-i18n="about.stat2">Partner Dealers</h4>
+      <p data-i18n="about.stat2_d">Certified showrooms nationwide.</p>
+    </div>
+    <div class="feature-card text-center">
+      <div class="fc-num">4.9★</div>
+      <h4 data-i18n="about.stat3">Customer Rating</h4>
+      <p data-i18n="about.stat3_d">From over 8,400 verified reviews.</p>
+    </div>
+    <div class="feature-card text-center">
+      <div class="fc-num">200</div>
+      <h4 data-i18n="about.stat4">Point Inspection</h4>
+      <p data-i18n="about.stat4_d">On every used vehicle listed.</p>
+    </div>
+  </section>
+
+  <!-- Mission / Vision -->
+  <section style="margin-top:64px;" class="two-col">
+    <div class="card-panel">
+      <div style="font-family:var(--font-display);font-size:14px;color:var(--accent);letter-spacing:.08em;margin-bottom:6px;" data-i18n="about.mission_label">OUR MISSION</div>
+      <h3 style="font-family:var(--font-display);font-size:28px;margin:0 0 12px;text-transform:uppercase;" data-i18n="about.mission_title">Honest deals. Zero hassle.</h3>
+      <p style="color:var(--muted);line-height:1.7;" data-i18n="about.mission_desc">To give every Saudi driver a marketplace where quality, price, and service are guaranteed — so choosing your next car feels like a celebration, not a compromise.</p>
+    </div>
+    <div class="card-panel">
+      <div style="font-family:var(--font-display);font-size:14px;color:var(--accent);letter-spacing:.08em;margin-bottom:6px;" data-i18n="about.vision_label">OUR VISION</div>
+      <h3 style="font-family:var(--font-display);font-size:28px;margin:0 0 12px;text-transform:uppercase;" data-i18n="about.vision_title">MENA's #1 car platform.</h3>
+      <p style="color:var(--muted);line-height:1.7;" data-i18n="about.vision_desc">To be the most trusted automotive marketplace in the Middle East by 2030 — powered by transparency, technology, and genuine customer obsession.</p>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section style="margin-top:64px;">
+    <h3 style="font-family:var(--font-display);font-size:36px;text-align:center;text-transform:uppercase;margin-bottom:32px;" data-i18n="about.values_title">What We Stand For</h3>
+    <div class="feature-grid">
+      <div class="feature-card"><div class="fc-num">01</div><h4 data-i18n="about.v1_t">Transparency</h4><p data-i18n="about.v1_d">Every price, every spec, every inspection — public and verifiable.</p></div>
+      <div class="feature-card"><div class="fc-num">02</div><h4 data-i18n="about.v2_t">Quality</h4><p data-i18n="about.v2_d">Only certified vehicles. Every one backed by a comprehensive warranty.</p></div>
+      <div class="feature-card"><div class="fc-num">03</div><h4 data-i18n="about.v3_t">Speed</h4><p data-i18n="about.v3_d">From browsing to driving home in as little as 72 hours.</p></div>
+      <div class="feature-card"><div class="fc-num">04</div><h4 data-i18n="about.v4_t">Service</h4><p data-i18n="about.v4_d">Dedicated advisors, WhatsApp support, after-sale follow-up.</p></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="margin-top:64px;" class="finance-card">
+    <div style="position:relative;z-index:1;">
+      <h2 data-i18n="about.cta_title">Ready to find your next car?</h2>
+      <p data-i18n="about.cta_desc">Explore thousands of listings or speak to an advisor today.</p>
+      <a href="direct-purchase.html" class="btn btn-primary" data-i18n="about.cta_btn">Browse Cars</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-slot" style="color:#fff">motors<span class="dot">city</span></div>
+        <p class="tagline" data-i18n="footer.tagline">MotorsCity is Saudi Arabia's premium automotive marketplace.</p>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)"><span data-i18n="footer.cr">Commercial Registration</span>: 1010-485-229</div>
+        <div class="footer-social">
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        <a href="offers.html" data-i18n="nav.offers">Offers</a>
+        <a href="auction.html" data-i18n="nav.auction">Auction</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.support">Support</h5>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        <a href="financing.html" data-i18n="nav.financing">Financing</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <div class="contact-mini">
+          <strong>WhatsApp</strong>+966 50 123 4567<br/><br/>
+          <strong>Email</strong>hello@motorscity.com
+        </div>
+        <div class="payment-cards">
+          <span class="pay-card">VISA</span>
+          <span class="pay-card">MASTERCARD</span>
+          <span class="pay-card">MADA</span>
+          <span class="pay-card">AMEX</span>
+          <span class="pay-card">STC PAY</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 MotorsCity. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>Made with 🚗 in Riyadh</div>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

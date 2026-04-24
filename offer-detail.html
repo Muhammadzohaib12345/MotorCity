@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claim Offer — MotorsCity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-slot">motors<span class="dot">city</span></a>
+    <button class="menu-toggle icon-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <ul class="nav-links">
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.direct">Direct Purchase</a></li>
+      <li><a class="nav-link" href="auction.html" data-i18n="nav.auction">Auction</a></li>
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.research">Research Car</a></li>
+      <li><a class="nav-link" href="direct-purchase.html?cat=outlet" data-i18n="nav.outlet">Outlet</a></li>
+      <li><a class="nav-link active" href="offers.html" data-i18n="nav.offers">Offers</a></li>
+      <li><a class="nav-link" href="financing.html" data-i18n="nav.financing">Financing <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="financing.html" data-i18n="nav.financing">Financing</a>
+          <a href="finance-application.html" data-i18n="nav.apply_finance">Apply for Finance</a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="#" data-i18n="nav.more">More <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-icons">
+      <button class="lang-toggle"><span class="active-lang">EN</span><span style="color:var(--muted-2)">/</span><span class="inactive-lang">AR</span></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 100 4h4v-4z"/></svg></button>
+      <div style="position:relative">
+        <button id="profileBtn" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <div id="profileMenu" class="profile-menu">
+          <a href="login.html" data-i18n="auth.login">Login</a>
+          <a href="signup.html" data-i18n="auth.signup">Sign Up</a>
+        </div>
+      </div>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg><span class="dot-badge"></span></button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="offer-layout">
+    <!-- Left: car info -->
+    <div>
+      <div class="detail-gallery" style="aspect-ratio: 16/10;">
+        <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=1200&q=80" alt="" />
+        <span class="offer-badge" style="top:16px;right:16px;">–18% OFF</span>
+      </div>
+      <h1 style="font-family:var(--font-display);font-size:36px;margin:20px 0 4px;text-transform:uppercase;">Mercedes-Benz GLE 450</h1>
+      <div style="color:var(--muted);">2024 · AMG Line Premium · Zero km</div>
+
+      <div style="display:flex;align-items:baseline;gap:14px;margin:18px 0 8px;">
+        <span style="text-decoration:line-through;color:var(--muted);">SAR 465,000</span>
+        <span class="detail-price" style="font-size:40px;">SAR 385,000</span>
+      </div>
+      <div style="color:var(--green);font-weight:700;font-size:14px;" data-i18n="offers.save">You save SAR 80,000</div>
+
+      <div class="spec-grid" style="margin-top:26px;">
+        <div class="spec-box"><div class="slabel"><span data-i18n="car.year">Year</span></div><div class="sval">2024</div></div>
+        <div class="spec-box"><div class="slabel"><span data-i18n="car.mileage">Mileage</span></div><div class="sval">0 km</div></div>
+        <div class="spec-box"><div class="slabel"><span data-i18n="car.fuel">Fuel</span></div><div class="sval">Petrol</div></div>
+        <div class="spec-box"><div class="slabel"><span data-i18n="car.transmission">Transmission</span></div><div class="sval">Automatic</div></div>
+      </div>
+
+      <div style="padding:18px;background:var(--surface-2);border-radius:var(--radius-md);margin-top:16px;">
+        <div style="font-weight:700;margin-bottom:6px;" data-i18n="offers.includes">This offer includes</div>
+        <div style="color:var(--muted);font-size:14px;line-height:1.7;">
+          ✓ 3 years / 100,000 km warranty<br>
+          ✓ 2 years free service<br>
+          ✓ Complimentary window tinting<br>
+          ✓ Free registration & plate
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: form -->
+    <aside class="card-panel" style="align-self:start;position:sticky;top:100px;">
+      <h3 style="font-family:var(--font-display);font-size:26px;margin:0 0 6px;text-transform:uppercase;" data-i18n="offers.request_title">Reserve This Offer</h3>
+      <p style="color:var(--muted);font-size:13px;margin:0 0 22px;" data-i18n="offers.request_sub">Fill the form and our advisor will reach you within 24 hours.</p>
+
+      <div class="form-grid">
+        <div class="form-field">
+          <label data-i18n="form.full_name">Full Name</label>
+          <input type="text" placeholder="Your full name" required />
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label data-i18n="form.contact">Contact No.</label>
+            <input type="tel" placeholder="+966 ..." required />
+          </div>
+          <div class="form-field">
+            <label data-i18n="form.email">Email</label>
+            <input type="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.select_vehicle">Select Vehicle</label>
+          <select>
+            <option>Mercedes-Benz GLE 450 — SAR 385,000</option>
+            <option>BMW 740Li xDrive — SAR 524,000</option>
+            <option>Lexus LS 500 — SAR 395,000</option>
+            <option>Toyota Land Cruiser GXR — SAR 285,000</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.city">City</label>
+          <select>
+            <option>Riyadh</option><option>Jeddah</option><option>Mecca</option><option>Medina</option>
+            <option>Dammam</option><option>Khobar</option><option>Tabuk</option><option>Abha</option><option>Taif</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.message">Message (optional)</label>
+          <textarea placeholder="Any specific requirements, trade-in details, preferred contact time..."></textarea>
+        </div>
+        <label style="display:flex;gap:10px;font-size:13px;color:var(--muted);align-items:flex-start;">
+          <input type="checkbox" checked style="margin-top:3px;"/>
+          <span data-i18n="form.consent">I agree to be contacted by MotorsCity regarding this offer.</span>
+        </label>
+        <button class="btn btn-primary" style="width:100%;margin-top:6px;" data-i18n="btn.submit_request">Submit Request</button>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-slot" style="color:#fff">motors<span class="dot">city</span></div>
+        <p class="tagline" data-i18n="footer.tagline">MotorsCity is Saudi Arabia's premium automotive marketplace.</p>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)"><span data-i18n="footer.cr">Commercial Registration</span>: 1010-485-229</div>
+        <div class="footer-social">
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        <a href="offers.html" data-i18n="nav.offers">Offers</a>
+        <a href="auction.html" data-i18n="nav.auction">Auction</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.support">Support</h5>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        <a href="financing.html" data-i18n="nav.financing">Financing</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <div class="contact-mini">
+          <strong>WhatsApp</strong>+966 50 123 4567<br/><br/>
+          <strong>Email</strong>hello@motorscity.com
+        </div>
+        <div class="payment-cards">
+          <span class="pay-card">VISA</span>
+          <span class="pay-card">MASTERCARD</span>
+          <span class="pay-card">MADA</span>
+          <span class="pay-card">AMEX</span>
+          <span class="pay-card">STC PAY</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 MotorsCity. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>Made with 🚗 in Riyadh</div>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotorsCity — Premium Automotive Marketplace</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-slot">motors<span class="dot">city</span></a>
+
+    <button class="menu-toggle icon-btn" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+
+    <ul class="nav-links">
+      <li><a class="nav-link active" href="direct-purchase.html" data-i18n="nav.direct">Direct Purchase</a></li>
+      <li><a class="nav-link" href="auction.html" data-i18n="nav.auction">Auction</a></li>
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.research">Research Car</a></li>
+      <li><a class="nav-link" href="direct-purchase.html?cat=outlet" data-i18n="nav.outlet">Outlet</a></li>
+      <li><a class="nav-link" href="offers.html" data-i18n="nav.offers">Offers</a></li>
+      <li>
+        <a class="nav-link" href="financing.html" data-i18n="nav.financing">Financing <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="financing.html" data-i18n="nav.financing">Financing</a>
+          <a href="finance-application.html" data-i18n="nav.apply_finance">Apply for Finance</a>
+        </div>
+      </li>
+      <li>
+        <a class="nav-link" href="#" data-i18n="nav.more">More <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        </div>
+      </li>
+    </ul>
+
+    <div class="nav-icons">
+      <button class="lang-toggle" aria-label="Language">
+        <span class="active-lang">EN</span>
+        <span style="color:var(--muted-2)">/</span>
+        <span class="inactive-lang">AR</span>
+      </button>
+
+      <button class="icon-btn" aria-label="Favorites" title="Favorites">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+      </button>
+
+      <button class="icon-btn" aria-label="Wallet" title="Wallet">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 100 4h4v-4z"/></svg>
+      </button>
+
+      <div style="position:relative">
+        <button id="profileBtn" class="icon-btn" aria-label="Account" title="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <div id="profileMenu" class="profile-menu">
+          <a href="login.html" data-i18n="auth.login">Login</a>
+          <a href="signup.html" data-i18n="auth.signup">Sign Up</a>
+          <a href="#" data-i18n="auth.myacc">My Account</a>
+        </div>
+      </div>
+
+      <button class="icon-btn" aria-label="Notifications" title="Notifications">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+        <span class="dot-badge"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO SLIDER ===================== -->
+<section class="hero">
+  <div class="slider" id="heroSlider" tabindex="0">
+    <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1920&q=80&auto=format&fit=crop')">
+      <div class="slide-content">
+        <div class="slide-eyebrow" data-i18n="hero.eyebrow">Saudi Arabia's Trusted Marketplace</div>
+        <h1 class="slide-title" data-i18n="hero.title_1">Drive Your Dream.</h1>
+        <p class="slide-text" data-i18n="hero.text">Browse thousands of inspected vehicles, win live auctions, and unlock flexible financing — all in one place.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="direct-purchase.html" class="btn btn-primary btn-lg" data-i18n="hero.explore">Explore Cars</a>
+          <a href="auction.html" class="btn btn-outline btn-lg" style="border-color:#fff;color:#fff" data-i18n="hero.auction">Live Auctions</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=80&auto=format&fit=crop')">
+      <div class="slide-content">
+        <div class="slide-eyebrow" data-i18n="hero.eyebrow">Saudi Arabia's Trusted Marketplace</div>
+        <h1 class="slide-title" data-i18n="hero.title_2">Buy. Bid. Finance.</h1>
+        <p class="slide-text" data-i18n="hero.text">Browse thousands of inspected vehicles, win live auctions, and unlock flexible financing — all in one place.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="direct-purchase.html" class="btn btn-primary btn-lg" data-i18n="hero.explore">Explore Cars</a>
+          <a href="auction.html" class="btn btn-outline btn-lg" style="border-color:#fff;color:#fff" data-i18n="hero.auction">Live Auctions</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=1920&q=80&auto=format&fit=crop')">
+      <div class="slide-content">
+        <div class="slide-eyebrow" data-i18n="hero.eyebrow">Saudi Arabia's Trusted Marketplace</div>
+        <h1 class="slide-title" data-i18n="hero.title_3">Premium Cars, Honest Prices</h1>
+        <p class="slide-text" data-i18n="hero.text">Browse thousands of inspected vehicles, win live auctions, and unlock flexible financing — all in one place.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="direct-purchase.html" class="btn btn-primary btn-lg" data-i18n="hero.explore">Explore Cars</a>
+          <a href="auction.html" class="btn btn-outline btn-lg" style="border-color:#fff;color:#fff" data-i18n="hero.auction">Live Auctions</a>
+        </div>
+      </div>
+    </div>
+
+    <button class="slide-nav slide-prev" aria-label="Previous">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="slide-nav slide-next" aria-label="Next">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <div class="slide-dots"></div>
+  </div>
+</section>
+
+<!-- ===================== SEARCH BAR ===================== -->
+<div class="container">
+  <div class="search-wrap">
+    <div class="search-tabs">
+      <button class="search-tab active" data-cat="new" data-i18n="search.new">New Cars</button>
+      <button class="search-tab" data-cat="used" data-i18n="search.used">Used Cars</button>
+      <button class="search-tab" data-cat="outlet" data-i18n="search.outlet">Outlet</button>
+    </div>
+    <div class="search-row">
+      <div class="search-input">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" data-i18n="search.placeholder" placeholder="Search by make, model or keyword..." />
+      </div>
+      <button class="btn btn-primary btn-lg search-submit" data-i18n="search.btn">Search</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== NEWLY ADDED CARS ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" data-i18n="sec.newly">Newly Added Cars</h2>
+        <p class="section-sub" data-i18n="sec.newly_sub">Fresh arrivals from trusted dealers across the kingdom.</p>
+      </div>
+      <div class="price-filter">
+        <label data-i18n="filter.sort">Sort by</label>
+        <select>
+          <option data-i18n="filter.latest">Latest</option>
+          <option data-i18n="filter.price_low">Price: Low to High</option>
+          <option data-i18n="filter.price_high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="car-grid">
+      <!-- Card 1 -->
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge green">NEW</div>
+          <button class="fav" aria-label="Favorite">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Toyota</span>
+          <h3 class="car-name">Land Cruiser GXR-V8</h3>
+          <p class="car-variant">2024 · 4.6L V8 · GCC Specs</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>0 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 22h12M4 9h10M4 4h10v18H4z"/><path d="M14 8h3l3 3v7a2 2 0 11-4 0v-4h-2"/></svg>Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 425,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 2 -->
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge green">NEW</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">BMW</span>
+          <h3 class="car-name">X7 xDrive40i</h3>
+          <p class="car-variant">2024 · 3.0L i6 · GCC Specs</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">0 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 498,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 3 -->
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge green">NEW</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Mercedes-Benz</span>
+          <h3 class="car-name">G-Class G63 AMG</h3>
+          <p class="car-variant">2024 · 4.0L V8 BiTurbo</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">0 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 915,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 4 -->
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge green">NEW</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Lexus</span>
+          <h3 class="car-name">LX 600 VIP</h3>
+          <p class="car-variant">2024 · 3.5L V6 TwinTurbo</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">0 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 685,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 5 -->
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge green">NEW</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Range Rover</span>
+          <h3 class="car-name">Autobiography P530</h3>
+          <p class="car-variant">2024 · 4.4L V8 TwinTurbo</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">0 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 865,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 6 -->
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge green">NEW</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Porsche</span>
+          <h3 class="car-name">Cayenne Turbo GT</h3>
+          <p class="car-variant">2024 · 4.0L V8 TwinTurbo</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">0 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 780,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div class="view-all-wrap">
+      <a href="direct-purchase.html" class="btn btn-outline btn-lg" data-i18n="filter.view_all">View All</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== USED CARS ===================== -->
+<section class="section" style="background:var(--surface-2)">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" data-i18n="sec.used">Used Cars</h2>
+        <p class="section-sub" data-i18n="sec.used_sub">Inspected, certified, and ready to drive.</p>
+      </div>
+      <div class="price-filter">
+        <label data-i18n="filter.sort">Sort by</label>
+        <select>
+          <option data-i18n="filter.latest">Latest</option>
+          <option data-i18n="filter.price_low">Price: Low to High</option>
+          <option data-i18n="filter.price_high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="car-grid">
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge amber">USED</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Nissan</span>
+          <h3 class="car-name">Patrol Platinum</h3>
+          <p class="car-variant">2021 · 5.6L V8</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">42,500 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 215,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge amber">USED</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Audi</span>
+          <h3 class="car-name">Q8 55 TFSI Quattro</h3>
+          <p class="car-variant">2022 · 3.0L V6 TwinTurbo</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">28,000 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 295,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge amber">USED</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Chevrolet</span>
+          <h3 class="car-name">Tahoe Premier</h3>
+          <p class="car-variant">2020 · 5.3L V8</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">65,400 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 168,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge amber">USED</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Hyundai</span>
+          <h3 class="car-name">Palisade Calligraphy</h3>
+          <p class="car-variant">2023 · 3.8L V6</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">18,200 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 145,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge amber">USED</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Ford</span>
+          <h3 class="car-name">Explorer Platinum</h3>
+          <p class="car-variant">2022 · 3.0L V6 EcoBoost</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">36,800 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 178,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="car-detail.html" class="car-card">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=800&q=80&auto=format&fit=crop" alt="">
+          <div class="corner-badge badge amber">USED</div>
+          <button class="fav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="car-body">
+          <span class="car-brand">Kia</span>
+          <h3 class="car-name">Telluride SX</h3>
+          <p class="car-variant">2023 · 3.8L V6</p>
+          <div class="car-specs">
+            <div class="spec"><span class="label">Mileage</span><span class="val">22,500 km</span></div>
+            <div class="spec"><span class="label">Fuel</span><span class="val">Petrol</span></div>
+            <div class="spec"><span class="label">Trans</span><span class="val">Auto</span></div>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">SAR 158,000</div>
+              <span class="vat" data-i18n="vat.inc">VAT Inclusive</span>
+            </div>
+            <span class="finance-badge" data-i18n="vat.finance_avail">Finance Available</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div class="view-all-wrap">
+      <a href="direct-purchase.html?cat=used" class="btn btn-outline btn-lg" data-i18n="filter.view_all">View All</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CARS BY CATEGORY ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" data-i18n="sec.category">Cars by Category</h2>
+        <p class="section-sub" data-i18n="sec.category_sub">Find your next ride however you like to shop.</p>
+      </div>
+    </div>
+
+    <div class="cat-tabs" role="tablist">
+      <button class="cat-tab active" data-tab="brand" data-i18n="sec.bybrand">By Brand</button>
+      <button class="cat-tab" data-tab="type" data-i18n="sec.bytype">By Type</button>
+      <button class="cat-tab" data-tab="budget" data-i18n="sec.bybudget">By Budget</button>
+    </div>
+
+    <!-- By Brand -->
+    <div class="brand-grid" data-panel="brand">
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">T</div><div class="brand-name">Toyota</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">N</div><div class="brand-name">Nissan</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">H</div><div class="brand-name">Hyundai</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">K</div><div class="brand-name">Kia</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">F</div><div class="brand-name">Ford</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">L</div><div class="brand-name">Lexus</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">B</div><div class="brand-name">BMW</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">M</div><div class="brand-name">Mercedes</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">A</div><div class="brand-name">Audi</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">P</div><div class="brand-name">Porsche</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">C</div><div class="brand-name">Chevrolet</div></a>
+      <a href="direct-purchase.html" class="brand-card"><div class="brand-logo">G</div><div class="brand-name">GMC</div></a>
+    </div>
+
+    <!-- By Type -->
+    <div class="type-grid" data-panel="type" hidden>
+      <a href="direct-purchase.html" class="type-card">
+        <div class="type-icon">🚗</div><div class="brand-name">Sedan</div>
+      </a>
+      <a href="direct-purchase.html" class="type-card">
+        <div class="type-icon">🚙</div><div class="brand-name">SUV</div>
+      </a>
+      <a href="direct-purchase.html" class="type-card">
+        <div class="type-icon">🏎️</div><div class="brand-name">Coupe</div>
+      </a>
+      <a href="direct-purchase.html" class="type-card">
+        <div class="type-icon">🚘</div><div class="brand-name">Hatchback</div>
+      </a>
+      <a href="direct-purchase.html" class="type-card">
+        <div class="type-icon">🚐</div><div class="brand-name">Minivan</div>
+      </a>
+      <a href="direct-purchase.html" class="type-card">
+        <div class="type-icon">🛻</div><div class="brand-name">Pickup</div>
+      </a>
+      <a href="direct-purchase.html" class="type-card">
+        <div class="type-icon">🏁</div><div class="brand-name">Convertible</div>
+      </a>
+      <a href="direct-purchase.html" class="type-card">
+        <div class="type-icon">⚡</div><div class="brand-name">Electric</div>
+      </a>
+    </div>
+
+    <!-- By Budget -->
+    <div class="budget-grid" data-panel="budget" hidden>
+      <a href="direct-purchase.html" class="budget-card">
+        <div class="budget-range">Under</div>
+        <div class="budget-amount">SAR 50K</div>
+        <div class="budget-arrow">→</div>
+      </a>
+      <a href="direct-purchase.html" class="budget-card">
+        <div class="budget-range">Between</div>
+        <div class="budget-amount">50K – 100K</div>
+        <div class="budget-arrow">→</div>
+      </a>
+      <a href="direct-purchase.html" class="budget-card">
+        <div class="budget-range">Between</div>
+        <div class="budget-amount">100K – 200K</div>
+        <div class="budget-arrow">→</div>
+      </a>
+      <a href="direct-purchase.html" class="budget-card">
+        <div class="budget-range">Between</div>
+        <div class="budget-amount">200K – 400K</div>
+        <div class="budget-arrow">→</div>
+      </a>
+      <a href="direct-purchase.html" class="budget-card">
+        <div class="budget-range">Between</div>
+        <div class="budget-amount">400K – 700K</div>
+        <div class="budget-arrow">→</div>
+      </a>
+      <a href="direct-purchase.html" class="budget-card">
+        <div class="budget-range">Luxury</div>
+        <div class="budget-amount">700K+</div>
+        <div class="budget-arrow">→</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRUST ===================== -->
+<section class="trust">
+  <div class="container trust-row">
+    <div class="trust-item">
+      <div class="ti-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <div>
+        <div class="ti-meta">Authorized By</div>
+        <div class="ti-val">Ministry of Commerce</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="ti-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </div>
+      <div>
+        <div class="ti-meta">Commercial Reg.</div>
+        <div class="ti-val">1010-485-229</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="ti-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <div>
+        <div class="ti-meta">Verified Dealers</div>
+        <div class="ti-val">500+ Partners</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="ti-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <div>
+        <div class="ti-meta">Available</div>
+        <div class="ti-val">24 / 7 Support</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" data-i18n="sec.how">How It Works</h2>
+        <p class="section-sub" data-i18n="sec.how_sub">Three simple steps to your next car.</p>
+      </div>
+    </div>
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="how-img" data-step="01" style="background-image:url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80&auto=format&fit=crop')"></div>
+        <h4>Browse & Compare</h4>
+        <p>Explore thousands of verified listings with transparent pricing, detailed specs, and condition reports.</p>
+      </div>
+      <div class="how-card">
+        <div class="how-img" data-step="02" style="background-image:url('https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&q=80&auto=format&fit=crop')"></div>
+        <h4>Inspect & Test Drive</h4>
+        <p>Book a visit with the dealer, inspect the car in person, and take it out for a test drive near you.</p>
+      </div>
+      <div class="how-card">
+        <div class="how-img" data-step="03" style="background-image:url('https://images.unsplash.com/photo-1516876437184-593fda40c7ce?w=800&q=80&auto=format&fit=crop')"></div>
+        <h4>Finance & Drive Away</h4>
+        <p>Choose cash or flexible financing, complete paperwork online, and drive your dream car home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="section" style="background:var(--surface-2)">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" data-i18n="sec.testimonials">What Our Customers Say</h2>
+        <p class="section-sub" data-i18n="sec.testimonials_sub">Real stories from drivers across Saudi Arabia.</p>
+      </div>
+    </div>
+
+    <div class="testimonials" id="testimonialSlider">
+      <div style="overflow:hidden;border-radius:var(--radius-lg)">
+        <div class="tm-track" style="transition: transform 500ms ease">
+          <div class="tm-slide" style="border-radius:0">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80&auto=format&fit=crop" alt="">
+            <div>
+              <p class="tm-quote">"MotorsCity made buying my Land Cruiser effortless. The financing process was transparent and I got my car within a week."</p>
+              <div class="tm-name">Abdullah Al-Otaibi</div>
+              <div class="tm-role">Riyadh · Verified Buyer</div>
+            </div>
+          </div>
+          <div class="tm-slide" style="border-radius:0">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&q=80&auto=format&fit=crop" alt="">
+            <div>
+              <p class="tm-quote">"Won a Mercedes G-Class at the live auction for 20% under market. Every step was secure and professional."</p>
+              <div class="tm-name">Sara Al-Ghamdi</div>
+              <div class="tm-role">Jeddah · Auction Winner</div>
+            </div>
+          </div>
+          <div class="tm-slide" style="border-radius:0">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&q=80&auto=format&fit=crop" alt="">
+            <div>
+              <p class="tm-quote">"Sold my BMW in 48 hours. The team handled inspection, paperwork, and payment — no headaches at all."</p>
+              <div class="tm-name">Mohammed Al-Harbi</div>
+              <div class="tm-role">Dammam · Seller</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tm-controls">
+        <button class="tm-btn tm-prev" aria-label="Previous">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="tm-btn tm-next" aria-label="Next">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SELL YOUR CAR ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="sell-cta">
+      <div>
+        <h2 data-i18n="sec.sell_title">Sell Your Car at the Best Price</h2>
+        <p data-i18n="sec.sell_text">Get an instant offer, meet verified buyers, and receive secure payment — we make selling effortless.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg" data-i18n="sec.get_price">Get Price Now</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=900&q=80&auto=format&fit=crop" alt="Sell your car">
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-slot" style="color:#fff">motors<span class="dot">city</span></div>
+        <p class="tagline" data-i18n="footer.tagline">MotorsCity is Saudi Arabia's premium automotive marketplace, connecting buyers with verified dealers, auctions, and financing partners.</p>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)">
+          <span data-i18n="footer.cr">Commercial Registration</span>: 1010-485-229
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        <a href="offers.html" data-i18n="nav.offers">Offers</a>
+        <a href="auction.html" data-i18n="nav.auction">Auction</a>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.support">Support</h5>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        <a href="financing.html" data-i18n="nav.financing">Financing</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <div class="contact-mini">
+          <strong>Location</strong>
+          King Fahd Road, Al Olaya,<br/>Riyadh, Saudi Arabia<br/><br/>
+
+          <strong>WhatsApp</strong>
+          +966 50 123 4567<br/><br/>
+
+          <strong>Email</strong>
+          hello@motorscity.com
+        </div>
+        <div class="payment-cards">
+          <span class="pay-card">VISA</span>
+          <span class="pay-card">MASTERCARD</span>
+          <span class="pay-card">MADA</span>
+          <span class="pay-card">AMEX</span>
+          <span class="pay-card">APPLE PAY</span>
+          <span class="pay-card">STC PAY</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 MotorsCity. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>Made with 🚗 in Riyadh</div>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+<script>
+  // Category tab switcher
+  document.querySelectorAll('.cat-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.cat-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const active = tab.dataset.tab;
+      document.querySelectorAll('[data-panel]').forEach(p => {
+        p.hidden = p.dataset.panel !== active;
+      });
+    });
+  });
+</script>
+</body>
+</html>

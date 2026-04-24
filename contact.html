@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — MotorsCity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-slot">motors<span class="dot">city</span></a>
+    <button class="menu-toggle icon-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <ul class="nav-links">
+      <li><a class="nav-link " href="direct-purchase.html" data-i18n="nav.direct">Direct Purchase</a></li>
+      <li><a class="nav-link " href="auction.html" data-i18n="nav.auction">Auction</a></li>
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.research">Research Car</a></li>
+      <li><a class="nav-link" href="direct-purchase.html?cat=outlet" data-i18n="nav.outlet">Outlet</a></li>
+      <li><a class="nav-link " href="offers.html" data-i18n="nav.offers">Offers</a></li>
+      <li><a class="nav-link " href="financing.html" data-i18n="nav.financing">Financing <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="financing.html" data-i18n="nav.financing">Financing</a>
+          <a href="finance-application.html" data-i18n="nav.apply_finance">Apply for Finance</a>
+        </div>
+      </li>
+      <li><a class="nav-link active" href="#" data-i18n="nav.more">More <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-icons">
+      <button class="lang-toggle"><span class="active-lang">EN</span><span style="color:var(--muted-2)">/</span><span class="inactive-lang">AR</span></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 010-4h14v4"/><path d="M3 5v14a2 2 0 002 2h16v-5"/><path d="M18 12a2 2 0 100 4h4v-4z"/></svg></button>
+      <div style="position:relative">
+        <button id="profileBtn" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <div id="profileMenu" class="profile-menu">
+          <a href="login.html" data-i18n="auth.login">Login</a>
+          <a href="signup.html" data-i18n="auth.signup">Sign Up</a>
+        </div>
+      </div>
+      <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg><span class="dot-badge"></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1 data-i18n="contact.title">Contact Us</h1>
+    <p data-i18n="contact.subtitle">Have a question? Want a test drive? We reply within a few hours, 7 days a week.</p>
+  </div>
+</section>
+
+<main class="container" style="padding:40px 0 80px;">
+  <div class="offer-layout">
+    <!-- Left: info -->
+    <div>
+      <h2 style="font-family:var(--font-display);font-size:34px;text-transform:uppercase;margin:0 0 20px;" data-i18n="contact.get_in_touch">Get in Touch</h2>
+
+      <div class="spec-grid" style="grid-template-columns:1fr;gap:14px;">
+        <div class="spec-box" style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:44px;height:44px;border-radius:12px;background:rgba(225,29,46,.08);display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="slabel" data-i18n="contact.head_office">Head Office</div>
+            <div class="sval">King Fahd Road, Olaya District</div>
+            <div style="color:var(--muted);font-size:13px;margin-top:2px;">Riyadh 12321, Saudi Arabia</div>
+          </div>
+        </div>
+
+        <div class="spec-box" style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:44px;height:44px;border-radius:12px;background:rgba(225,29,46,.08);display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.72 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="slabel" data-i18n="contact.call_us">Call Us</div>
+            <div class="sval">+966 50 123 4567</div>
+            <div style="color:var(--muted);font-size:13px;margin-top:2px;" data-i18n="contact.hours">Saturday – Thursday, 9 AM – 9 PM</div>
+          </div>
+        </div>
+
+        <div class="spec-box" style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:44px;height:44px;border-radius:12px;background:rgba(25,195,125,.1);display:flex;align-items:center;justify-content:center;color:var(--green);flex-shrink:0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.9.9-2.9-.2-.3A8 8 0 1112 20z"/></svg>
+          </div>
+          <div>
+            <div class="slabel" data-i18n="contact.whatsapp">WhatsApp</div>
+            <div class="sval">+966 50 123 4567</div>
+            <div style="color:var(--muted);font-size:13px;margin-top:2px;" data-i18n="contact.247">24/7 chat support</div>
+          </div>
+        </div>
+
+        <div class="spec-box" style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:44px;height:44px;border-radius:12px;background:rgba(225,29,46,.08);display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="slabel" data-i18n="contact.email">Email</div>
+            <div class="sval">hello@motorscity.com</div>
+            <div style="color:var(--muted);font-size:13px;margin-top:2px;" data-i18n="contact.reply_time">We reply within 2 hours</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Branches -->
+      <h3 style="font-family:var(--font-display);font-size:22px;text-transform:uppercase;margin:32px 0 14px;" data-i18n="contact.branches">Our Showrooms</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">
+        <div class="spec-box"><div class="slabel">Riyadh</div><div class="sval">Olaya St.</div></div>
+        <div class="spec-box"><div class="slabel">Jeddah</div><div class="sval">Tahlia St.</div></div>
+        <div class="spec-box"><div class="slabel">Dammam</div><div class="sval">King Saud Rd.</div></div>
+        <div class="spec-box"><div class="slabel">Khobar</div><div class="sval">Prince Turki St.</div></div>
+      </div>
+    </div>
+
+    <!-- Right: form -->
+    <aside class="card-panel" style="align-self:start;">
+      <h3 style="font-family:var(--font-display);font-size:26px;margin:0 0 6px;text-transform:uppercase;" data-i18n="contact.send_msg">Send Us a Message</h3>
+      <p style="color:var(--muted);font-size:13px;margin:0 0 22px;" data-i18n="contact.send_sub">Fill in the form and we will be in touch shortly.</p>
+
+      <div class="form-grid">
+        <div class="form-field">
+          <label data-i18n="form.full_name">Full Name</label>
+          <input type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label data-i18n="form.contact">Phone</label>
+            <input type="tel" placeholder="+966 ..." required />
+          </div>
+          <div class="form-field">
+            <label data-i18n="form.email">Email</label>
+            <input type="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.subject">Subject</label>
+          <select>
+            <option data-i18n="contact.s_general">General Inquiry</option>
+            <option data-i18n="contact.s_buying">Buying a Car</option>
+            <option data-i18n="contact.s_selling">Selling My Car</option>
+            <option data-i18n="contact.s_finance">Financing</option>
+            <option data-i18n="contact.s_auction">Auctions</option>
+            <option data-i18n="contact.s_support">After-Sale Support</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label data-i18n="form.message">Message</label>
+          <textarea placeholder="Tell us how we can help..." required></textarea>
+        </div>
+        <button class="btn btn-primary" style="width:100%;margin-top:6px;" data-i18n="btn.send_message">Send Message</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Map placeholder -->
+  <section style="margin-top:56px;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border);aspect-ratio:21/9;background:linear-gradient(135deg,#1a1d24,#0f1115);position:relative;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);">
+    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    <div style="position:absolute;bottom:24px;left:24px;color:#fff;">
+      <div style="font-family:var(--font-display);font-size:22px;">RIYADH HEAD OFFICE</div>
+      <div style="color:rgba(255,255,255,.6);font-size:13px;">King Fahd Road, Olaya District · 24.7136° N, 46.6753° E</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-slot" style="color:#fff">motors<span class="dot">city</span></div>
+        <p class="tagline" data-i18n="footer.tagline">MotorsCity is Saudi Arabia's premium automotive marketplace.</p>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)"><span data-i18n="footer.cr">Commercial Registration</span>: 1010-485-229</div>
+        <div class="footer-social">
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        <a href="offers.html" data-i18n="nav.offers">Offers</a>
+        <a href="auction.html" data-i18n="nav.auction">Auction</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.support">Support</h5>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        <a href="financing.html" data-i18n="nav.financing">Financing</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <div class="contact-mini">
+          <strong>WhatsApp</strong>+966 50 123 4567<br/><br/>
+          <strong>Email</strong>hello@motorscity.com
+        </div>
+        <div class="payment-cards">
+          <span class="pay-card">VISA</span>
+          <span class="pay-card">MASTERCARD</span>
+          <span class="pay-card">MADA</span>
+          <span class="pay-card">AMEX</span>
+          <span class="pay-card">STC PAY</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 MotorsCity. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>Made with 🚗 in Riyadh</div>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

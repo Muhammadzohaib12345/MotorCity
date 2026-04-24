@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hyundai Tucson 2023 - Auction — MotorsCity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-slot">motors<span class="dot">city</span></a>
+    <button class="menu-toggle icon-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <ul class="nav-links">
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.direct">Direct Purchase</a></li>
+      <li><a class="nav-link active" href="auction.html" data-i18n="nav.auction">Auction</a></li>
+      <li><a class="nav-link" href="direct-purchase.html" data-i18n="nav.research">Research Car</a></li>
+      <li><a class="nav-link" href="direct-purchase.html?cat=outlet" data-i18n="nav.outlet">Outlet</a></li>
+      <li><a class="nav-link" href="offers.html" data-i18n="nav.offers">Offers</a></li>
+      <li><a class="nav-link" href="financing.html" data-i18n="nav.financing">Financing <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="financing.html" data-i18n="nav.financing">Financing</a>
+          <a href="finance-application.html" data-i18n="nav.apply_finance">Apply for Finance</a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="#" data-i18n="nav.more">More <span class="chev"></span></a>
+        <div class="dropdown">
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-icons">
+      <button class="lang-toggle"><span class="active-lang">EN</span><span style="color:var(--muted-2)">/</span><span class="inactive-lang">AR</span></button>
+      <button class="icon-btn" title="Favorites"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+      <button class="icon-btn" title="Downloads"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></button>
+      <div style="position:relative">
+        <button id="profileBtn" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <div id="profileMenu" class="profile-menu">
+          <a href="login.html" data-i18n="auth.login">Login</a>
+          <a href="signup.html" data-i18n="auth.signup">Sign Up</a>
+        </div>
+      </div>
+      <button class="icon-btn" title="Notifications"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg><span class="dot-badge"></span></button>
+    </div>
+  </div>
+</header>
+
+
+<main class="container">
+
+  <div style="font-size:13px;color:var(--muted);padding:20px 0;">
+    <a href="auction.html" style="color:var(--muted);">Auctions</a>
+    <span style="margin:0 8px;">/</span>
+    <a href="auction-car.html?id=A-2401" style="color:var(--muted);">Mohammad Alsafi &amp; Partner</a>
+    <span style="margin:0 8px;">/</span>
+    <span style="color:var(--ink);font-weight:600;">Hyundai Tucson 2023 · Stock #6499</span>
+  </div>
+
+  <div class="auc-detail-top">
+    <div>
+      <div class="auc-gallery-main">
+        <img id="galleryMain" src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=1200&q=80" alt="Car" />
+        <button class="auc-gallery-nav prev" id="galleryPrev" aria-label="Previous">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="auc-gallery-nav next" id="galleryNext" aria-label="Next">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+      <div class="auc-gallery-bar">
+        <div style="font-size:12px;color:var(--muted);">Image <span id="galleryIdx">1</span> / 5</div>
+        <button class="auc-gallery-link" onclick="document.getElementById('thumbRow').scrollIntoView({behavior:'smooth'})">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          View Gallery
+        </button>
+      </div>
+      <div class="auc-thumbs" id="thumbRow">
+        <img class="active" src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=300&q=80" alt="" />
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=300&q=80" alt="" />
+        <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=300&q=80" alt="" />
+        <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=300&q=80" alt="" />
+        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=300&q=80" alt="" />
+      </div>
+    </div>
+
+    <div>
+      <div class="auc-quick-row">
+        <div class="auc-quick-cell">
+          <div class="lbl">Year</div>
+          <div class="val">2023</div>
+        </div>
+        <div class="auc-quick-cell">
+          <div class="lbl">Condition</div>
+          <div class="val">Used</div>
+        </div>
+        <div class="auc-quick-cell">
+          <div class="lbl">Stock No</div>
+          <div class="val">#6499</div>
+        </div>
+        <div class="auc-quick-cell">
+          <div class="lbl">Colors</div>
+          <div class="val" style="font-size:11px;"><span class="color-dot" style="background:#c0c0c0;"></span>Ext<br><span class="color-dot" style="background:#d9c89e;"></span>Int</div>
+        </div>
+      </div>
+
+      <button class="auc-fav-btn" id="aucFavBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        <span>Add to Favorites</span>
+      </button>
+
+      <h1 class="auc-car-headline">Hyundai Tucson 2023</h1>
+
+      <div class="auc-section-card">
+        <h4 class="auc-section-head">Auction Info</h4>
+        <div class="auc-kv-list">
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>Auction No</span><span class="v">#A-2401</span></div>
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>Auction Reference</span><span class="v">MC-REF-2401-SA</span></div>
+        </div>
+        <div class="timer-label" style="padding:14px 0 4px;">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Time Left</span>
+        </div>
+        <div class="auc-timer-inline timer-bar" data-countdown data-ends-ms="21600000"></div>
+      </div>
+
+      <div class="auc-section-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <div class="auc-section-head" style="margin:0;">Plate Number</div>
+          <div class="plate-preview">ر ب ه 7892</div>
+        </div>
+        <div class="auc-kv-list">
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="8" rx="1"/><line x1="7" y1="8" x2="7" y2="16"/><line x1="10" y1="8" x2="10" y2="16"/><line x1="14" y1="8" x2="14" y2="16"/><line x1="17" y1="8" x2="17" y2="16"/></svg>VIN</span><span class="v">0</span></div>
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>Condition</span><span class="v">Used</span></div>
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Registration</span><span class="v">SAR-2023-78921</span></div>
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16.5 14.5"/></svg>Mileage</span><span class="v">200,244 km</span></div>
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Auction Start</span><span class="v">22 Apr 2026 · 9:00 AM</span></div>
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Auction Ends</span><span class="v">24 Apr 2026 · 9:00 PM</span></div>
+          <div class="auc-kv"><span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Location</span><span class="v">King Fahd Rd, Riyadh</span></div>
+          <div class="auc-kv">
+            <span class="k"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Inspection Report</span>
+            <span class="v link" onclick="document.getElementById('inspectionSection').scrollIntoView({behavior:'smooth'})">View Report →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="auc-section-card" style="background:linear-gradient(120deg,#0f1115,#1a1d24);color:#fff;border-color:transparent;">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;">
+          <span style="font-size:11px;text-transform:uppercase;color:#9ca3af;letter-spacing:.06em;">Current Bid</span>
+          <span style="font-size:11px;color:#9ca3af;">23 bids</span>
+        </div>
+        <div style="font-family:var(--font-display);font-size:36px;letter-spacing:.02em;">SAR <span id="bidMin">85,000</span></div>
+        <div style="display:flex;gap:8px;margin-top:16px;">
+          <input id="bidInput" type="number" placeholder="Enter bid (min 85,000)" style="flex:1;padding:12px 14px;border-radius:999px;border:1px solid #2a2d34;background:#0a0a0a;color:#fff;font-size:14px;outline:0;"/>
+          <button id="placeBidBtn" class="btn btn-primary">Place Bid</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="overview-section">
+  <div class="container">
+    <h2 class="overview-title">Car Overview</h2>
+    <div class="overview-grid">
+      
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="15" x2="15" y2="15"/></svg></div>
+  <div>
+    <div class="lbl">Stock No.</div>
+    <div class="val">6499</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+  <div>
+    <div class="lbl">Make Year</div>
+    <div class="val">2023</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+  <div>
+    <div class="lbl">Condition</div>
+    <div class="val">Used</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16.5 14.5"/></svg></div>
+  <div>
+    <div class="lbl">KM Driven</div>
+    <div class="val">200,244 Kms</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 01-9 9"/></svg></div>
+  <div>
+    <div class="lbl">Trim</div>
+    <div class="val">Premium</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15 15 0 010 20 15 15 0 010-20z"/></svg></div>
+  <div>
+    <div class="lbl">Import</div>
+    <div class="val">GCC</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 11h2v7a2 2 0 01-2 2H5a2 2 0 01-2-2V4a2 2 0 012-2h5v7"/><rect x="14" y="4" width="5" height="4" rx="1"/></svg></div>
+  <div>
+    <div class="lbl">Exterior Color</div>
+    <div class="val">Silver</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 9V6a2 2 0 00-2-2H6a2 2 0 00-2 2v3"/><path d="M2 15a2 2 0 012-2h16a2 2 0 012 2v3H2z"/></svg></div>
+  <div>
+    <div class="lbl">Interior Color</div>
+    <div class="val">Beige – Cloth</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M3 12h-2M21 12h2M8 8V4h8v4"/></svg></div>
+  <div>
+    <div class="lbl">Engine Size</div>
+    <div class="val">2.0L</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="5" cy="19" r="2"/><line x1="5" y1="7" x2="5" y2="17"/><line x1="7" y1="19" x2="17" y2="19"/><line x1="5" y1="5" x2="19" y2="19"/></svg></div>
+  <div>
+    <div class="lbl">Transmission</div>
+    <div class="val">Auto</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></div>
+  <div>
+    <div class="lbl">Drive Type</div>
+    <div class="val">4X2</div>
+  </div>
+</div>
+<div class="overview-item">
+  <div class="overview-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="22" x2="15" y2="22"/><line x1="4" y1="9" x2="14" y2="9"/><path d="M14 22V4a2 2 0 00-2-2H6a2 2 0 00-2 2v18"/><path d="M14 13h2a2 2 0 012 2v2a2 2 0 002 2h0a2 2 0 002-2V9l-3-3"/></svg></div>
+  <div>
+    <div class="lbl">Fuel Type</div>
+    <div class="val">Petrol</div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="inspection-section" id="inspectionSection">
+  <div class="container">
+    <h2 class="inspection-title">Inspection Report</h2>
+    <div class="inspection-grid">
+      <div class="inspection-img-col">
+        <img src="https://images.unsplash.com/photo-1632823471565-1ecdf5c6da77?w=800&q=80" alt="Vehicle inspection" />
+        <div class="disclaimer-box">
+          <strong>Disclaimer:</strong> A basic inspection was conducted. Only the points above were checked, and results are not guaranteed. Buyers should conduct a comprehensive review before buying.
+        </div>
+      </div>
+      <div class="inspection-list">
+        
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 9V6a2 2 0 00-2-2H6a2 2 0 00-2 2v3"/><path d="M2 15a2 2 0 012-2h16a2 2 0 012 2v3H2z"/></svg></span>
+    <span>Interior</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-pass">Pass <span class="pill-count pass">1</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+    <span>Exterior</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-notice">Notice <span class="pill-count notice">5</span></span><span class="lbl-pass">Pass <span class="pill-count pass">17</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M3 12h-2M21 12h2M8 8V4h8v4"/></svg></span>
+    <span>Engine</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-notice">Notice <span class="pill-count notice">1</span></span><span class="lbl-pass">Pass <span class="pill-count pass">4</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="5" cy="19" r="2"/><line x1="5" y1="7" x2="5" y2="17"/><line x1="7" y1="19" x2="17" y2="19"/><line x1="5" y1="5" x2="19" y2="19"/></svg></span>
+    <span>Transmission</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-pass">Pass <span class="pill-count pass">2</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="22" x2="15" y2="22"/><line x1="4" y1="9" x2="14" y2="9"/><path d="M14 22V4a2 2 0 00-2-2H6a2 2 0 00-2 2v18"/><path d="M14 13h2a2 2 0 012 2v2a2 2 0 002 2h0a2 2 0 002-2V9l-3-3"/></svg></span>
+    <span>Exhaust System</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-pass">Pass <span class="pill-count pass">1</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></span>
+    <span>Brake System</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-pass">Pass <span class="pill-count pass">2</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+    <span>Electrical Controls</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-pass">Pass <span class="pill-count pass">2</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15 15 0 010 20 15 15 0 010-20z"/></svg></span>
+    <span>AC System</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-pass">Pass <span class="pill-count pass">3</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 01-9 9"/></svg></span>
+    <span>Steering</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-pass">Pass <span class="pill-count pass">2</span></span></div>
+</div>
+<div class="inspection-row">
+  <div class="inspection-label">
+    <span class="i-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16.5 14.5"/></svg></span>
+    <span>Tyre</span>
+  </div>
+  <div class="inspection-result"><span class="lbl-pass">Pass <span class="pill-count pass">5</span></span></div>
+</div>
+      </div>
+    </div>
+    <button class="view-full-btn" id="openInspectionModal">View Full Details</button>
+  </div>
+</section>
+
+<div class="inspection-modal-backdrop" id="inspectionModal">
+  <div class="inspection-modal">
+    <div class="insp-modal-head">
+      <h3 class="insp-modal-title">Inspection Report</h3>
+      <div class="insp-modal-actions">
+        <a href="#" class="insp-download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Report
+        </a>
+        <button class="insp-close-btn" id="closeInspectionModal" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="insp-tabs" id="inspTabs">
+      <button class="insp-tab active" data-tab="overview">Overview</button><button class="insp-tab" data-tab="interior">Interior</button><button class="insp-tab" data-tab="exterior">Exterior<span class="count">4</span></button><button class="insp-tab" data-tab="engine">Engine<span class="count">1</span></button><button class="insp-tab" data-tab="transmission">Transmission</button><button class="insp-tab" data-tab="exhaust">Exhaust System</button><button class="insp-tab" data-tab="brake">Brake System</button><button class="insp-tab" data-tab="electrical">Electrical Controls</button><button class="insp-tab" data-tab="ac">AC System</button><button class="insp-tab" data-tab="steering">Steering</button><button class="insp-tab" data-tab="tyre">Tyre</button>
+    </div>
+
+    <div class="insp-modal-body" id="inspModalBody">
+      <section class="insp-checklist-card" id="cat-overview">
+        <div class="insp-checklist-head">
+          <h4>54-Point Inspection Checklist</h4>
+          <div class="date">Date of Inspection: <strong>22/04/2026 - 04:38 AM</strong></div>
+        </div>
+        <div class="insp-count-row">
+          <span class="insp-count-pass"><span class="dot">✓</span>47 Passed</span>
+          <span class="insp-count-identified"><span class="dot">!</span>7 Identified</span>
+        </div>
+
+        <div class="insp-vehicle-details">
+          <h5>Full Vehicle Details</h5>
+          <div class="insp-vehicle-row"><span class="k">Brand</span><span class="v">Hyundai</span></div>
+          <div class="insp-vehicle-row"><span class="k">Model</span><span class="v">Tucson</span></div>
+          <div class="insp-vehicle-row"><span class="k">Color</span><span class="v">Silver</span></div>
+          <div class="insp-vehicle-row more-row" hidden><span class="k">Year</span><span class="v">2023</span></div>
+          <div class="insp-vehicle-row more-row" hidden><span class="k">Trim</span><span class="v">Premium</span></div>
+          <div class="insp-vehicle-row more-row" hidden><span class="k">Engine</span><span class="v">2.0L Petrol</span></div>
+          <div class="insp-vehicle-row more-row" hidden><span class="k">Transmission</span><span class="v">Auto</span></div>
+          <div class="insp-vehicle-row more-row" hidden><span class="k">Mileage</span><span class="v">200,244 km</span></div>
+          <button class="show-more-btn" id="showMoreBtn">Show More</button>
+        </div>
+      </section>
+
+      
+<section class="insp-category-block" id="cat-interior">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 9V6a2 2 0 00-2-2H6a2 2 0 00-2 2v3"/><path d="M2 15a2 2 0 012-2h16a2 2 0 012 2v3H2z"/></svg></span>
+    <span>Interior</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Steering Wheel</span><span class="item-status pass"></span></li><li><span class="item-name">A/C Control</span><span class="item-status pass"></span></li><li><span class="item-name">Passenger Front Seat</span><span class="item-status pass"></span></li><li><span class="item-name">Driver Front Seat</span><span class="item-status pass"></span></li><li><span class="item-name">Rear Seats 2nd row</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-exterior">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+    <span>Exterior</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Front Bumper</span><span class="item-status pass"></span></li><li><span class="item-name">Rear Bumper</span><span class="item-status pass"></span></li><li><span class="item-name">Engine Hood</span><span class="item-note">⚠ Small Ding</span></li><li><span class="item-name">Front Right Door</span><span class="item-status pass"></span></li><li><span class="item-name">Front Left Door</span><span class="item-note">⚠ Dent Work</span></li><li><span class="item-name">Back Right Door</span><span class="item-status pass"></span></li><li><span class="item-name">Back Left Door</span><span class="item-status pass"></span></li><li><span class="item-name">Trunk Door</span><span class="item-note">⚠ Dent Work</span></li><li><span class="item-name">Front Right Fender</span><span class="item-status pass"></span></li><li><span class="item-name">Front Left Fender</span><span class="item-note">⚠ Dent Work</span></li><li><span class="item-name">Rear Right Fender</span><span class="item-status pass"></span></li><li><span class="item-name">Rear Left Fender</span><span class="item-note">⚠ Dent Work</span></li><li><span class="item-name">Wheel Rim Front Right</span><span class="item-status pass"></span></li><li><span class="item-name">Wheel Rim Front Left</span><span class="item-status pass"></span></li><li><span class="item-name">Wheel Rim Back Left</span><span class="item-status pass"></span></li><li><span class="item-name">Wheel Rim Back Right</span><span class="item-status pass"></span></li><li><span class="item-name">Front Glass Right</span><span class="item-status pass"></span></li><li><span class="item-name">Front Glass Left</span><span class="item-status pass"></span></li><li><span class="item-name">Second Row Glass Right</span><span class="item-status pass"></span></li><li><span class="item-name">Second Row Glass Left</span><span class="item-status pass"></span></li><li><span class="item-name">Rear Glass</span><span class="item-status pass"></span></li><li><span class="item-name">Side Mirror Right</span><span class="item-status pass"></span></li><li><span class="item-name">Side Mirror Left</span><span class="item-status pass"></span></li><li><span class="item-name">Rocker Panel Right</span><span class="item-status pass"></span></li><li><span class="item-name">Rocker Panel Left</span><span class="item-status pass"></span></li><li><span class="item-name">Roof</span><span class="item-note">⚠ Small Ding</span></li><li><span class="item-name">Front Grill</span><span class="item-status pass"></span></li><li><span class="item-name">Full Body</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-engine">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M3 12h-2M21 12h2M8 8V4h8v4"/></svg></span>
+    <span>Engine</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Engine Status</span><span class="item-note">⚠ Replaced</span></li><li><span class="item-name">Engine Sound</span><span class="item-status pass"></span></li><li><span class="item-name">Belts</span><span class="item-status pass"></span></li><li><span class="item-name">Engine Light</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-transmission">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="5" cy="19" r="2"/><line x1="5" y1="7" x2="5" y2="17"/><line x1="7" y1="19" x2="17" y2="19"/><line x1="5" y1="5" x2="19" y2="19"/></svg></span>
+    <span>Transmission</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Transmission Status</span><span class="item-status pass"></span></li><li><span class="item-name">Gear Shifting</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-exhaust">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="22" x2="15" y2="22"/><line x1="4" y1="9" x2="14" y2="9"/><path d="M14 22V4a2 2 0 00-2-2H6a2 2 0 00-2 2v18"/><path d="M14 13h2a2 2 0 012 2v2a2 2 0 002 2h0a2 2 0 002-2V9l-3-3"/></svg></span>
+    <span>Exhaust System</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Smoking Exhaust</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-brake">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></span>
+    <span>Brake System</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Brake Status</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-electrical">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+    <span>Electrical Controls</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Head Lights</span><span class="item-status pass"></span></li><li><span class="item-name">Rear Lights</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-ac">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15 15 0 010 20 15 15 0 010-20z"/></svg></span>
+    <span>AC System</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">AC Status</span><span class="item-status pass"></span></li><li><span class="item-name">AC Controls</span><span class="item-status pass"></span></li><li><span class="item-name">AC Sound</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-steering">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 01-9 9"/></svg></span>
+    <span>Steering</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Steering Status</span><span class="item-status pass"></span></li><li><span class="item-name">Steering Rack</span><span class="item-status pass"></span></li></ul>
+</section>
+<section class="insp-category-block" id="cat-tyre">
+  <div class="insp-category-title">
+    <span class="cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16.5 14.5"/></svg></span>
+    <span>Tyre</span>
+  </div>
+  <ul class="insp-category-items"><li><span class="item-name">Front Left Tyre</span><span class="item-status pass"></span></li><li><span class="item-name">Front Right Tyre</span><span class="item-status pass"></span></li><li><span class="item-name">Rear Left Tyre</span><span class="item-status pass"></span></li><li><span class="item-name">Rear Right Tyre</span><span class="item-status pass"></span></li><li><span class="item-name">All Tyres</span><span class="item-status pass"></span></li></ul>
+</section>
+    </div>
+  </div>
+</div>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-slot" style="color:#fff">motors<span class="dot">city</span></div>
+        <p class="tagline" data-i18n="footer.tagline">MotorsCity is Saudi Arabia's premium automotive marketplace, connecting buyers with verified dealers, auctions, and financing partners.</p>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)">
+          <span data-i18n="footer.cr">Commercial Registration</span>: 1010-485-229
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="why-choose-us.html" data-i18n="nav.why">Why Choose Us</a>
+        <a href="offers.html" data-i18n="nav.offers">Offers</a>
+        <a href="auction.html" data-i18n="nav.auction">Auction</a>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.support">Support</h5>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        <a href="financing.html" data-i18n="nav.financing">Financing</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
+      <div>
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <div class="contact-mini">
+          <strong>Location</strong>
+          King Fahd Road, Al Olaya,<br/>Riyadh, Saudi Arabia<br/><br/>
+
+          <strong>WhatsApp</strong>
+          +966 50 123 4567<br/><br/>
+
+          <strong>Email</strong>
+          hello@motorscity.com
+        </div>
+        <div class="payment-cards">
+          <span class="pay-card">VISA</span>
+          <span class="pay-card">MASTERCARD</span>
+          <span class="pay-card">MADA</span>
+          <span class="pay-card">AMEX</span>
+          <span class="pay-card">APPLE PAY</span>
+          <span class="pay-card">STC PAY</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 MotorsCity. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>Made with 🚗 in Riyadh</div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+<script src="auction.js"></script>
+
+<script>
+/* Gallery */
+const gImages = ["https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=1200&q=80","https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1200&q=80","https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=1200&q=80","https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=1200&q=80","https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1200&q=80"];
+let gIdx = 0;
+const gMain = document.getElementById("galleryMain");
+const gCounter = document.getElementById("galleryIdx");
+const gThumbs = document.querySelectorAll("#thumbRow img");
+function setGalleryIdx(idx){ gIdx=(idx+gImages.length)%gImages.length; gMain.src=gImages[gIdx]; gCounter.textContent=gIdx+1; gThumbs.forEach((t,n)=>t.classList.toggle("active",n===gIdx)); }
+document.getElementById("galleryPrev").addEventListener("click",()=>setGalleryIdx(gIdx-1));
+document.getElementById("galleryNext").addEventListener("click",()=>setGalleryIdx(gIdx+1));
+gThumbs.forEach((t,n)=>t.addEventListener("click",()=>setGalleryIdx(n)));
+
+/* Fav button */
+document.getElementById("aucFavBtn").addEventListener("click", function(){
+  this.classList.toggle("active");
+  const txt=this.querySelector("span");
+  txt.textContent=this.classList.contains("active")?"Added to Favorites":"Add to Favorites";
+});
+
+/* Modal open/close */
+const modal = document.getElementById("inspectionModal");
+document.getElementById("openInspectionModal").addEventListener("click", () => {
+  modal.classList.add("open");
+  document.body.style.overflow="hidden";
+});
+document.getElementById("closeInspectionModal").addEventListener("click", () => {
+  modal.classList.remove("open");
+  document.body.style.overflow="";
+});
+modal.addEventListener("click", (e) => {
+  if(e.target===modal){ modal.classList.remove("open"); document.body.style.overflow=""; }
+});
+
+/* Tab scroll inside modal */
+document.querySelectorAll("#inspTabs .insp-tab").forEach(tab => {
+  tab.addEventListener("click", () => {
+    document.querySelectorAll("#inspTabs .insp-tab").forEach(t => t.classList.remove("active"));
+    tab.classList.add("active");
+    const target = document.getElementById("cat-" + tab.dataset.tab);
+    const body = document.getElementById("inspModalBody");
+    if (target && body) {
+      body.scrollTo({ top: target.offsetTop - body.offsetTop - 10, behavior: "smooth" });
+    }
+  });
+});
+
+/* Show more */
+document.getElementById("showMoreBtn").addEventListener("click", function(){
+  const rows = document.querySelectorAll(".more-row");
+  const hidden = rows[0].hasAttribute("hidden");
+  rows.forEach(r => hidden ? r.removeAttribute("hidden") : r.setAttribute("hidden",""));
+  this.textContent = hidden ? "Show Less" : "Show More";
+});
+</script>
+
+</body>
+</html>
